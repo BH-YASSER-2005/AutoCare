@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        style="@style/Toolbar"
+        app:navigationContentDescription="@string/back"
+        app:navigationIcon="@drawable/ic_back" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/space_m">
+
+            <!-- Card 1: what was done -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical"
+                android:padding="@dimen/space_m">
+
+                <TextView style="@style/Auth.Subtitle"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:labelFor="@+id/type" android:text="@string/type" />
+
+                <Spinner
+                    android:id="@+id/type" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:entries="@array/intervention_types"
+                    android:minHeight="@dimen/touch_min" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/date"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/space_s"
+                    android:minHeight="@dimen/touch_min" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/mileageLayout" style="@style/Field" android:hint="@string/mileage"
+                    app:boxCornerRadiusBottomEnd="@dimen/corner" app:boxCornerRadiusBottomStart="@dimen/corner"
+                    app:boxCornerRadiusTopEnd="@dimen/corner" app:boxCornerRadiusTopStart="@dimen/corner">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/mileage" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:inputType="number"
+                        android:maxLength="7" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/costLayout" style="@style/Field" android:hint="@string/cost"
+                    app:boxCornerRadiusBottomEnd="@dimen/corner" app:boxCornerRadiusBottomStart="@dimen/corner"
+                    app:boxCornerRadiusTopEnd="@dimen/corner" app:boxCornerRadiusTopStart="@dimen/corner">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/cost" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:inputType="numberDecimal"
+                        android:maxLength="11" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <!-- Card 2: description, and the result for a diagnostic -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical"
+                android:padding="@dimen/space_m">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/notesLayout" style="@style/Field" android:hint="@string/description_notes"
+                    app:boxCornerRadiusBottomEnd="@dimen/corner" app:boxCornerRadiusBottomStart="@dimen/corner"
+                    app:boxCornerRadiusTopEnd="@dimen/corner" app:boxCornerRadiusTopStart="@dimen/corner">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/notes" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:gravity="top"
+                        android:inputType="textMultiLine|textCapSentences"
+                        android:maxLength="500" android:minLines="3" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <LinearLayout
+                    android:id="@+id/resultBlock"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView style="@style/Auth.Subtitle"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/result_label" />
+
+                    <RadioGroup
+                        android:id="@+id/resultGroup"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:checkedButton="@+id/resultOk">
+                        <RadioButton android:id="@+id/resultOk" android:layout_width="match_parent"
+                            android:layout_height="wrap_content" android:minHeight="@dimen/touch_min"
+                            android:text="@string/result_ok" android:textColor="@color/auth_text" />
+                        <RadioButton android:id="@+id/resultWatch" android:layout_width="match_parent"
+                            android:layout_height="wrap_content" android:minHeight="@dimen/touch_min"
+                            android:text="@string/result_watch" android:textColor="@color/auth_text" />
+                        <RadioButton android:id="@+id/resultCritical" android:layout_width="match_parent"
+                            android:layout_height="wrap_content" android:minHeight="@dimen/touch_min"
+                            android:text="@string/result_critical" android:textColor="@color/auth_text" />
+                    </RadioGroup>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Card 3: optional garage -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical"
+                android:padding="@dimen/space_m">
+
+                <TextView style="@style/Auth.Subtitle"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/space_s"
+                    android:text="@string/section_garage_intervention" />
+
+                <TextView style="@style/Body"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/space_s"
+                    android:text="@string/garage_hint" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/garageNameLayout" style="@style/Field" android:hint="@string/garage_name"
+                    app:boxCornerRadiusBottomEnd="@dimen/corner" app:boxCornerRadiusBottomStart="@dimen/corner"
+                    app:boxCornerRadiusTopEnd="@dimen/corner" app:boxCornerRadiusTopStart="@dimen/corner">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/garageName" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:inputType="textCapWords"
+                        android:maxLength="40" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/garagePhoneLayout" style="@style/Field" android:hint="@string/garage_phone"
+                    app:boxCornerRadiusBottomEnd="@dimen/corner" app:boxCornerRadiusBottomStart="@dimen/corner"
+                    app:boxCornerRadiusTopEnd="@dimen/corner" app:boxCornerRadiusTopStart="@dimen/corner">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/garagePhone" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:inputType="phone"
+                        android:maxLength="20" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/useUsualGarage"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:minHeight="@dimen/touch_min"
+                    android:text="@string/use_usual_garage" />
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/save" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_l"
+                android:minHeight="@dimen/touch_min" android:text="@string/save"
+                app:cornerRadius="@dimen/corner" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/delete"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minHeight="@dimen/touch_min" android:text="@string/delete"
+                android:visibility="gone" app:cornerRadius="@dimen/corner" />
+
+            <TextView style="@style/Auth.Signature"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m" android:gravity="center"
+                android:text="@string/signature" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

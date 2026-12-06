@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tagline">Your maintenance logbook</string>
+    <string name="my_vehicles">My vehicles</string>
+    <string name="greeting">Hello, %1$s</string>
+    <string name="search_hint">Search (brand, model, plate)</string>
+    <string name="empty_vehicles">No vehicle yet. Tap + to add one.</string>
+    <string name="no_result">No result</string>
+    <string name="add_vehicle">Add vehicle</string>
+    <string name="edit_vehicle">Edit vehicle</string>
+    <string name="delete_vehicle">Delete vehicle</string>
+    <string name="delete_vehicle_confirm">Delete this vehicle and its whole history?</string>
+    <string name="brand">Brand</string>
+    <string name="model">Model</string>
+    <string name="plate">License plate</string>
+    <string name="year">Year</string>
+    <string name="mileage">Mileage (km)</string>
+    <string name="garage_name">Garage name (optional)</string>
+    <string name="garage_phone">Garage phone (optional)</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="back">Back</string>
+    <string name="add_intervention">Add intervention</string>
+    <string name="edit_intervention">Edit intervention</string>
+    <string name="delete_intervention_confirm">Delete this intervention?</string>
+    <string name="empty_interventions">No intervention recorded.</string>
+    <string name="type">Intervention type</string>
+    <string name="cost">Cost (TND)</string>
+    <string name="notes">Notes</string>
+    <string name="date_value">Date: %1$s</string>
+    <string name="total_cost">Total maintenance cost</string>
+    <string name="call_garage">Call garage</string>
+    <string name="share">Share</string>
+    <string name="no_garage">No garage saved</string>
+    <string name="garage_line">Garage: %1$s %2$s</string>
+    <string name="vehicle_subtitle">%1$s • %2$d • %3$d km</string>
+    <string name="money">%1$s TND</string>
+    <string name="intervention_count">Interventions: %1$d</string>
+    <string name="intervention_subtitle">%1$s • %2$d km</string>
+    <string name="stats_line">Interventions: %1$d • Average: %2$s TND</string>
+    <string name="share_line">- %1$s: %2$s, %3$d km, %4$s TND</string>
+    <string name="share_total">Total: %1$s TND</string>
+    <string name="share_owner">Owner: %1$s</string>
+    <string name="settings">Settings</string>
+    <string name="user_name">Your name</string>
+    <string name="dark_theme">Dark theme</string>
+    <string name="sort_by">Sort vehicles by</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_cost">Total cost</string>
+    <string name="sort_mileage">Mileage</string>
+    <string name="error_required">Required field</string>
+    <string name="error_year">Invalid year (1950 to next year)</string>
+    <string name="error_mileage">Between 0 and 2,000,000 km</string>
+    <string name="error_cost">Invalid amount (0 to 1,000,000, max 3 decimals)</string>
+    <string name="error_phone">Invalid number</string>
+    <string name="error_no_phone">No valid garage number</string>
+    <string name="error_no_app">No app available for this action</string>
+    <string-array name="intervention_types">
+        <item>Oil change</item>
+        <item>Brakes</item>
+        <item>Tyres</item>
+        <item>Battery</item>
+        <item>Service check</item>
+        <item>Repair</item>
+        <item>Diagnostic</item>
+        <item>Other</item>
+    </string-array>
+    <string name="welcome_title">Take care of your car</string>
+    <string name="welcome_text">Maintenance, mileage and expenses in one place.</string>
+    <string name="create_account">Create account</string>
+    <string name="log_in">Log in</string>
+    <string name="login_title">Welcome back</string>
+    <string name="login_text">Log in to continue.</string>
+    <string name="signup_title">Create your account</string>
+    <string name="signup_text">Your account is saved on this device.</string>
+    <string name="full_name">Full name</string>
+    <string name="email">Email address</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="no_account">No account? Sign up</string>
+    <string name="have_account">Already registered? Log in</string>
+    <string name="car_image">Sports car illustration</string>
+    <string name="error_name">At least 2 characters</string>
+    <string name="error_email">Invalid email address</string>
+    <string name="error_password">At least 8 characters, with a letter and a digit</string>
+    <string name="error_confirm">Passwords do not match</string>
+    <string name="error_email_taken">An account already exists with this email</string>
+    <string name="error_credentials">Wrong email or password</string>
+    <string name="log_out">Log out</string>
+    <string name="log_out_confirm">Do you want to log out?</string>
+    <string name="signed_in_as">Signed in as %1$s</string>
+    <string name="stats_title">Statistics</string>
+    <string name="stat_interventions">Interventions</string>
+    <string name="stat_average">Average</string>
+    <string name="stat_last">Latest</string>
+    <string name="stat_by_category">Spending by category</string>
+    <string name="history_title">Maintenance history</string>
+    <string name="filter_all">All</string>
+    <string name="cat_oil">Oil change</string>
+    <string name="cat_repair">Repairs and parts</string>
+    <string name="cat_maintenance">General maintenance</string>
+    <string name="cat_diagnostic">Diagnostics</string>
+    <string name="cat_other">Other services</string>
+    <string name="empty_filtered">No intervention in this category.</string>
+    <string name="result_label">Diagnostic result</string>
+    <string name="result_ok">No issue</string>
+    <string name="result_watch">To monitor</string>
+    <string name="result_critical">Critical</string>
+    <string name="result_line">Result: %1$s</string>
+    <string name="garage_short">Garage: %1$s</string>
+    <string name="description_notes">Description and notes</string>
+    <string name="section_garage">Garage (optional)</string>
+    <string name="share_item">• %1$s — %2$s (%3$d km): %4$s TND</string>
+    <string name="save_success">Saved successfully</string>
+    <string name="save_error">Could not save. Please try again.</string>
+    <string name="delete_success">Deleted</string>
+    <string name="delete_error">Could not delete</string>
+    <string name="error_mileage_low">Inconsistent mileage: at least %1$d km (previous intervention)</string>
+    <string name="error_mileage_high">Inconsistent mileage: at most %1$d km (next intervention)</string>
+    <string name="error_vehicle_mileage_low">Lower than the mileage already recorded (%1$d km)</string>
+    <string name="view_full_history">View full history</string>
+    <string name="usual_garage">Usual garage</string>
+    <string name="section_garage_intervention">Garage for this intervention</string>
+    <string name="garage_hint">Saved for this intervention only: the vehicle\'s usual garage does not change.</string>
+    <string name="use_usual_garage">Use usual garage</string>
+    <string name="usual_garage_line">Usual garage: %1$s %2$s</string>
+</resources>

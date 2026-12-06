@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="soft_stroke">#26808890</color>
+    <color name="icon_bg">#241565D8</color>
+    <dimen name="header_radius">28dp</dimen>
+    <dimen name="header_car">72dp</dimen>
+    <dimen name="icon_circle">48dp</dimen>
+    <dimen name="icon_size">26dp</dimen>
+    <dimen name="card_radius">20dp</dimen>
+    <dimen name="card_elevation">2dp</dimen>
+    <dimen name="empty_icon">56dp</dimen>
+</resources>

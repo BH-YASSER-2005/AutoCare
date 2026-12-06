@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="result_ok">#2E9E5B</color>
+    <color name="result_watch">#E09B00</color>
+    <color name="result_critical">#E04B4B</color>
+    <dimen name="bar_thickness">8dp</dimen>
+    <dimen name="bar_radius">4dp</dimen>
+    <dimen name="tile_icon">24dp</dimen>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="auth_bg">#070D1A</color>
+    <color name="auth_bg_top">#0D2247</color>
+    <color name="auth_blue">#3D8BFF</color>
+    <color name="auth_text">#F4F7FF</color>
+    <color name="auth_muted">#A7B4CC</color>
+    <color name="auth_card">#CC111C33</color>
+    <color name="auth_stroke">#33FFFFFF</color>
+
+    <dimen name="auth_logo">96dp</dimen>
+    <dimen name="auth_car">180dp</dimen>
+    <dimen name="auth_car_small">110dp</dimen>
+    <dimen name="text_display">36sp</dimen>
+    <dimen name="text_headline">28sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+    <dimen name="stroke">1dp</dimen>
+
+    <style name="Theme.AutoCare.Auth" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/auth_blue</item>
+        <item name="colorOnPrimary">@color/auth_text</item>
+        <item name="colorOnSurface">@color/auth_text</item>
+        <item name="colorOnSurfaceVariant">@color/auth_muted</item>
+        <item name="android:windowBackground">@drawable/bg_auth</item>
+        <item name="android:statusBarColor">@color/auth_bg_top</item>
+        <item name="android:navigationBarColor">@color/auth_bg</item>
+    </style>
+
+    <style name="Auth" />
+
+    <style name="Auth.Headline">
+        <item name="android:textColor">@color/auth_text</item>
+        <item name="android:textSize">@dimen/text_headline</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="Auth.Subtitle">
+        <item name="android:textColor">@color/auth_muted</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+    </style>
+
+    <style name="Auth.Signature">
+        <item name="android:textColor">@color/auth_muted</item>
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:letterSpacing">0.2</item>
+    </style>
+</resources>

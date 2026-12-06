@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        style="@style/Toolbar"
+        app:navigationContentDescription="@string/back"
+        app:navigationIcon="@drawable/ic_back" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="@dimen/space_m">
+
+            <ImageView
+                android:layout_width="match_parent" android:layout_height="@dimen/auth_car_small"
+                android:contentDescription="@string/car_image" android:src="@drawable/img_car" />
+
+            <TextView style="@style/Auth.Headline"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center" android:text="@string/welcome_title" />
+
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m" android:background="@drawable/bg_card"
+                android:orientation="vertical" android:padding="@dimen/space_m">
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/brandLayout" style="@style/Field" android:hint="@string/brand"
+                    app:boxCornerRadiusBottomEnd="@dimen/corner" app:boxCornerRadiusBottomStart="@dimen/corner"
+                    app:boxCornerRadiusTopEnd="@dimen/corner" app:boxCornerRadiusTopStart="@dimen/corner">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/brand" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:inputType="textCapWords"
+                        android:maxLength="40" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/modelLayout" style="@style/Field" android:hint="@string/model"
+                    app:boxCornerRadiusBottomEnd="@dimen/corner" app:boxCornerRadiusBottomStart="@dimen/corner"
+                    app:boxCornerRadiusTopEnd="@dimen/corner" app:boxCornerRadiusTopStart="@dimen/corner">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/model" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:inputType="textCapWords"
+                        android:maxLength="40" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/plateLayout" style="@style/Field" android:hint="@string/plate"
+                    app:boxCornerRadiusBottomEnd="@dimen/corner" app:boxCornerRadiusBottomStart="@dimen/corner"
+                    app:boxCornerRadiusTopEnd="@dimen/corner" app:boxCornerRadiusTopStart="@dimen/corner">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/plate" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:inputType="textCapCharacters"
+                        android:maxLength="20" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/yearLayout" style="@style/Field" android:hint="@string/year"
+                    app:boxCornerRadiusBottomEnd="@dimen/corner" app:boxCornerRadiusBottomStart="@dimen/corner"
+                    app:boxCornerRadiusTopEnd="@dimen/corner" app:boxCornerRadiusTopStart="@dimen/corner">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/year" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:inputType="number"
+                        android:maxLength="4" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/mileageLayout" style="@style/Field" android:hint="@string/mileage"
+                    app:boxCornerRadiusBottomEnd="@dimen/corner" app:boxCornerRadiusBottomStart="@dimen/corner"
+                    app:boxCornerRadiusTopEnd="@dimen/corner" app:boxCornerRadiusTopStart="@dimen/corner">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/mileage" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:inputType="number"
+                        android:maxLength="7" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m" android:background="@drawable/bg_card"
+                android:orientation="vertical" android:padding="@dimen/space_m">
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/garageNameLayout" style="@style/Field" android:hint="@string/garage_name"
+                    app:boxCornerRadiusBottomEnd="@dimen/corner" app:boxCornerRadiusBottomStart="@dimen/corner"
+                    app:boxCornerRadiusTopEnd="@dimen/corner" app:boxCornerRadiusTopStart="@dimen/corner">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/garageName" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:inputType="textCapWords"
+                        android:maxLength="40" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/garagePhoneLayout" style="@style/Field" android:hint="@string/garage_phone"
+                    app:boxCornerRadiusBottomEnd="@dimen/corner" app:boxCornerRadiusBottomStart="@dimen/corner"
+                    app:boxCornerRadiusTopEnd="@dimen/corner" app:boxCornerRadiusTopStart="@dimen/corner">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/garagePhone" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:inputType="phone"
+                        android:maxLength="20" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/save" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_l"
+                android:minHeight="@dimen/touch_min" android:text="@string/save"
+                app:cornerRadius="@dimen/corner" />
+
+            <TextView style="@style/Auth.Signature"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m" android:gravity="center"
+                android:text="@string/signature" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            style="@style/Toolbar"
+            app:navigationContentDescription="@string/back"
+            app:navigationIcon="@drawable/ic_back" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:baselineAligned="false">
+
+            <!-- Left pane: identity, figures, actions, categories -->
+            <ScrollView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:clipToPadding="false"
+                android:padding="@dimen/space_s">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_header"
+                android:orientation="vertical"
+                android:paddingBottom="@dimen/space_l"
+                android:paddingTop="@dimen/space_m" android:paddingHorizontal="@dimen/space_m">
+                <TextView android:id="@+id/info"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="0dp"
+                    android:textColor="@color/on_hero" android:textSize="@dimen/text_body" />
+                <TextView android:id="@+id/garage"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="0dp"
+                    android:layout_marginTop="2dp"
+                    android:alpha="0.75" android:textColor="@color/on_hero" android:textSize="@dimen/text_body" />
+                <TextView
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="0dp"
+                    android:layout_marginTop="@dimen/space_l"
+                    android:alpha="0.8"
+                    android:text="@string/total_cost" android:textColor="@color/on_hero"
+                    android:textSize="@dimen/text_body" />
+                <TextView android:id="@+id/total"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="0dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:textColor="@color/on_hero" android:textSize="@dimen/text_headline" />
+            </LinearLayout>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/space_m"
+                android:layout_marginTop="-20dp"
+                app:cardBackgroundColor="@color/surface"
+                app:cardCornerRadius="@dimen/card_radius"
+                app:cardElevation="@dimen/card_elevation"
+                app:strokeColor="@color/soft_stroke"
+                app:strokeWidth="@dimen/stroke">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <LinearLayout
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical"
+                        android:paddingVertical="@dimen/space_m">
+                        <TextView android:id="@+id/statCount" style="@style/Title"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:textColor="@color/accent" />
+                        <TextView style="@style/Body"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp" android:gravity="center"
+                            android:text="@string/stat_interventions" />
+                    </LinearLayout>
+                    <View android:layout_width="1dp" android:layout_height="match_parent"
+                        android:layout_marginVertical="@dimen/space_m"
+                        android:background="@color/soft_stroke" />
+                    <LinearLayout
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical"
+                        android:paddingVertical="@dimen/space_m">
+                        <TextView android:id="@+id/statAverage" style="@style/Title"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:textColor="@color/accent" />
+                        <TextView style="@style/Body"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp" android:gravity="center"
+                            android:text="@string/stat_average" />
+                    </LinearLayout>
+                    <View android:layout_width="1dp" android:layout_height="match_parent"
+                        android:layout_marginVertical="@dimen/space_m"
+                        android:background="@color/soft_stroke" />
+                    <LinearLayout
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical"
+                        android:paddingVertical="@dimen/space_m">
+                        <TextView android:id="@+id/statLast" style="@style/Title"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:textColor="@color/accent" />
+                        <TextView style="@style/Body"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp" android:gravity="center"
+                            android:text="@string/stat_last" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="0dp"
+                android:layout_marginTop="@dimen/space_m"
+                android:orientation="horizontal">
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/call"
+                    style="@style/Widget.Material3.Button.TonalButton"
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/space_s" android:layout_weight="1"
+                    android:minHeight="@dimen/touch_min" android:text="@string/call_garage" />
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/share"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:minHeight="@dimen/touch_min" android:text="@string/share" />
+            </LinearLayout>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="0dp"
+                android:layout_marginTop="@dimen/space_m"
+                app:cardBackgroundColor="@color/surface"
+                app:cardCornerRadius="@dimen/card_radius"
+                app:cardElevation="@dimen/card_elevation"
+                app:strokeColor="@color/soft_stroke"
+                app:strokeWidth="@dimen/stroke">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_m">
+                    <TextView style="@style/Title"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:text="@string/stat_by_category" />
+                    <LinearLayout
+                        android:id="@+id/categoryRows"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+                </LinearLayout>
+            </ScrollView>
+
+            <!-- Right pane: history -->
+            <ScrollView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:clipToPadding="false"
+                android:paddingBottom="@dimen/space_l">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+            <TextView style="@style/Title"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/space_m"
+                android:layout_marginTop="@dimen/space_l"
+                android:text="@string/history_title" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/add"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/space_m"
+                android:layout_marginTop="@dimen/space_m"
+                android:minHeight="52dp"
+                android:text="@string/add_intervention"
+                android:textSize="@dimen/text_body"
+                app:cornerRadius="@dimen/corner"
+                app:icon="@drawable/ic_add"
+                app:iconGravity="textStart"
+                app:iconPadding="@dimen/space_s" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/history"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/space_m"
+                android:layout_marginTop="@dimen/space_s"
+                android:minHeight="52dp"
+                android:text="@string/view_full_history"
+                android:textSize="@dimen/text_body"
+                app:cornerRadius="@dimen/corner" />
+                </LinearLayout>
+            </ScrollView>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
